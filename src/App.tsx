@@ -17,7 +17,7 @@ export default function App() {
 							path="/"
 							element={
 								<Navigate
-									to="/overview"
+									to="/emails"
 									replace
 								/>
 							}
